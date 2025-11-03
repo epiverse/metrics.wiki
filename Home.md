@@ -13,6 +13,13 @@ We can now import this module, or any individual basic metric:
 ```javascript
 euclid = (await import('https://epiverse.github.io/metrics/basic.mjs')).euclid
 ```
+One can also retrieve the full module
+```javascript
+mod = (await import('https://epiverse.github.io/metrics/basic.mjs'))
+```
+```javascript
+mod.euclid()
+```
 Note how execution of, say, the Euclidean Distance, is entirely performed on the client side:
 
 ```javascript
