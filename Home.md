@@ -19,6 +19,7 @@ mod = (await import('https://epiverse.github.io/metrics/basic.mjs'))
 ```
 ```javascript
 mod.euclid()
+5.196152422706632
 ```
 Note how execution of, say, the Euclidean Distance, is entirely performed on the client side:
 
