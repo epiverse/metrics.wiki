@@ -64,6 +64,7 @@ dAB<=dAB+dAC
 true
 
 #### Cosine Distance
+
 ```javascript
 dAB = mod.cosine(A,B)
 0.6
