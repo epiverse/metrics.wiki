@@ -41,9 +41,9 @@ By definition, metrics are functions that have to satisfy a number of properties
 
 ### Example data:
 ```javascript
-A=[1, 0]
-B=[0.6, 0.8]
-C=[-0.8, 0.6]
+A=[1, 0];
+B=[0.6, 0.8];
+C=[-0.8, 0.6];
 ```
 ### Load module:
 ```javascript
@@ -65,3 +65,5 @@ dAC = mod.euclid(A,C)
 
 dAB<=(dAB+dAC)
 true```
+
+#### Cosine Distance
