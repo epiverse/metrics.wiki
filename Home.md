@@ -51,4 +51,4 @@ mod = (await import('https://epiverse.github.io/metrics/basic.mjs'))
 ```
 ### Test triangular inequality
 
-### Euclidean
+#### Euclidean
