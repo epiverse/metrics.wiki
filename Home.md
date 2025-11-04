@@ -64,9 +64,12 @@ dAB<=dAB+dAC
 true
 
 #### Cosine Distance
-```javascript
-dAB = mod.cosine(A,B) = 0.4
-dBC = mod.cosine(B,C) = 1
-dAC = mod.cosine(A,C) = 1.8
+```A=[1, 0];
+B=[0.6, 0.8];
+C=[-0.8, 0.6];
+(2) [-0.8, 0.6]
+dAB = mod.cosine(A,B) = 0.6
+dBC = mod.cosine(B,C) = 0
+dAC = mod.cosine(A,C) = -0.8
 dAB<=dAB+dAC
-true```
+false```
