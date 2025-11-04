@@ -74,4 +74,4 @@ dBC = mod.cosine(B,C)
 dAC = mod.cosine(A,C)
 -0.8
 dAB<=dAB+dAC
-false```
+false
