@@ -64,10 +64,7 @@ dAB<=dAB+dAC
 true
 
 #### Cosine Distance
-```A=[1, 0];
-B=[0.6, 0.8];
-C=[-0.8, 0.6];
-(2) [-0.8, 0.6]
+```javascript
 dAB = mod.cosine(A,B)
 0.6
 dBC = mod.cosine(B,C)
