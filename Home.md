@@ -61,6 +61,6 @@ dBC = mod.euclid(B,C)
 dAC = mod.euclid(A,C)
 1.8973665961010275
 dAB<=dAB+dAC
-true```
+true
 
 #### Cosine Distance
