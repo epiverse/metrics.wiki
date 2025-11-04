@@ -51,7 +51,7 @@ mod = (await import('https://epiverse.github.io/metrics/basic.mjs'))
 ```
 ### Test triangular inequality
 
-#### Euclidean
+#### Euclidean Distance
 
 ```javascript
 dAB = mod.euclid(A,B)
@@ -65,11 +65,8 @@ true
 
 #### Cosine Distance
 ```javascript
-dAB = mod.cosine(A,B)
-0.4
-dBC = mod.cosine(B,C)
-1
-dAC = mod.cosine(A,C)
-1.8
+dAB = mod.cosine(A,B) = 0.4
+dBC = mod.cosine(B,C) = 1
+dAC = mod.cosine(A,C) = 1.8
 dAB<=dAB+dAC
 true```
