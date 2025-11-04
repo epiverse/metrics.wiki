@@ -52,14 +52,14 @@ mod = (await import('https://epiverse.github.io/metrics/basic.mjs'))
 ### Test triangular inequality
 
 #### Euclidean
-javascript```dAB = mod.euclid(A,B) 0.894427190999916
 
+```javascript
+dAB = mod.euclid(A,B)
+0.894427190999916
 dBC = mod.euclid(B,C)
 1.414213562373095
-
 dAC = mod.euclid(A,C)
 1.8973665961010275
-
 dAB<=dAB+dAC
 true```
 
