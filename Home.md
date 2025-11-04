@@ -39,4 +39,11 @@ mod.cosine([1,2,3],[4,5,6])
 
 By definition, metrics are functions that have to satisfy a number of properties, a) non-negative; b) permutable; and c) triangular inequality. The two metrics approached here, Euclidean and Cosine, provide clear examples of the distinction.
 
+Example data:
+```javascript
+A [1, 0]
+B [0.6, 0.8]
+C [-0.8, 0.6]
+```
+
 ### Euclidean
