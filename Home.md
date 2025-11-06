@@ -27,6 +27,8 @@ Note how execution of, say, the Euclidean Distance, is entirely performed on the
 dist = ((await import('https://epiverse.github.io/metrics/basic.mjs')).euclid)([1,2,3],[4,5,6])
 5.196152422706632
 ```
+> note in these demonstrations that, when not specified, the vectors [1,2,3] and [4,5,6] will be used as default inputs.
+
 ### Cosine distance
 
 A quick inspection of the module will show other metrics. such as cosine distance:
