@@ -43,9 +43,9 @@ By definition, metrics are functions that have to satisfy a number of properties
 
 ### Example data:
 ```javascript
-A=[1, 0];
-B=[0.6, 0.8];
-C=[-0.8, 0.6];
+A=[1,0];
+B=[0.6,0.8];
+C=[-0.8,0.6];
 ```
 ### Load module:
 ```javascript
@@ -67,13 +67,15 @@ true
 ```
 
 #### Cosine Distance --> did not pass triangular inequality test
+```javascript
+A=[1,0];
+B=[0.6,0.8];
+C=[-0.8,0.6];
+```
 
 ```javascript
-dAB = mod.cosine(A,B)
-0.6
-dBC = mod.cosine(B,C)
-0
-dAC = mod.cosine(A,C)
--0.8
-dAB<=dAB+dAC
+dAB = mod.cosine(A,B) = 0.4
+dBC = mod.cosine(B,C) = 1
+dAC = mod.cosine(A,C) = 1.8
+dAC<=(dAB+dBC)
 false
