@@ -11,5 +11,5 @@ modShared = (await import('https://epiverse.github.io/metrics/shared.mjs'))
 remember that as with basic metrics, you can debug methods by calling them directly, for example,
 
 ```javascript
-(await import('http://localhost:8000/metrics/shared.mjs')).sortWithIndexes()
+srtInd = (await import('http://localhost:8000/metrics/shared.mjs')).sortWithIndexes()
 ```
